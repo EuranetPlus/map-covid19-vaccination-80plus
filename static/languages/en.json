@@ -1,13 +1,12 @@
 {
-  "title": "Which EU countries offer the best employment prospects?",
-  "subtitle": "Future employment growth in these countries in 2022-2035 is estimated at 5.6%.",
+  "title": "What is the COVID-19 vaccination rate among people aged 80 and over in the EU?",
+  "subtitle": "During the 2025–26 season, reported COVID-19 vaccination coverage among people aged 80 and over ranged from 0.4% in Hungary to 85.3% in Denmark across 18 reporting EU countries.",
   "textNoteDescription": "Note",
-  "textNote": "sdchdc",
+  "textNote": "The figures show COVID-19 vaccination coverage among people aged 80 and over during the 2025–26 campaign, covering 1 August 2025 to 27 March 2026. National reporting periods vary. The rates concern vaccination during this campaign, not lifetime vaccination. Blank countries did not report data and are not counted as zero. Netherlands data may underestimate uptake.",
   "textSourceDescription": "Source",
-  "textSource": "sdcshdc",
+  "textSource": "ECDC (2026)",
   "linkDataAccessDescription": "Access the data",
-  "extraInfo_DE": "Germany Accelerates Renewable Energy Rollout, Targets 80% Clean Power by 2030",
-  "extraInfo_FR": "French Parliament Approves Major Immigration Reform Bill Amid Nationwide Protests",
   "legend1": "No data available",
+  "customUnitLabel": "of people aged 80 and over",
   "tooltipExtraInfoLabel": "Click here"
 }
