@@ -1,13 +1,12 @@
 {
-  "title": "Liema pajjiżi tal-UE joffru l-aħjar prospetti ta' impjieg?",
-  "subtitle": "It-tkabbir futur fl-impjiegi f'dawn il-pajjiżi fl-2022-2035 huwa stmat għal 5.6%.",
+  "title": "X'inhi r-rata ta' tilqim kontra l-COVID-19 fost persuni ta' 80 sena jew aktar fl-UE?",
+  "subtitle": "Matul l-istaġun 2025–26, il-kopertura rrappurtata tat-tilqim kontra l-COVID-19 fost persuni ta’ 80 sena jew aktar varjat minn 0.4% fl-Ungerija sa 85.3% fid-Danimarka fi 18-il pajjiż tal-UE li rrappurtaw.",
   "textNoteDescription": "Nota",
-  "textNote": "sdchdc",
+  "textNote": "Iċ-ċifri juru l-kopertura tat-tilqim kontra l-COVID-19 fost persuni ta’ 80 sena jew aktar matul il-kampanja tal-2025–26, li tkopri l-1 ta’ Awwissu 2025 sas-27 ta’ Marzu 2026. Il-perjodi ta’ rappurtar nazzjonali jvarjaw. Ir-rati jikkonċernaw it-tilqim matul din il-kampanja, mhux it-tilqim tul il-ħajja. Il-pajjiżi vojta ma rrappurtawx dejta u mhumiex magħduda bħala żero. Id-dejta tal-Olanda tista’ tissottovaluta l-adozzjoni.",
   "textSourceDescription": "Sors",
-  "textSource": "sdcshdc",
-  "linkDataAccessDescription": "Aċċessa għad-data",
-  "extraInfo_DE": "Il-Ġermanja Tħaffef il-Ħruġ tal-Enerġija Rinnovabbli, Timmira 80% Enerġija Nadifa sal-2030",
-  "extraInfo_FR": "Il-Parlament Franċiż Japprova Abbozz ta' Liġi ta' Riforma Maġġuri fl-Immigrazzjoni Fost Protesti Nazzjonali",
+  "textSource": "ECDC (2026)",
+  "linkDataAccessDescription": "Aċċessa d-dejta",
   "legend1": "L-ebda dejta disponibbli",
+  "customUnitLabel": "ta’ nies li għandhom 80 sena jew aktar",
   "tooltipExtraInfoLabel": "Ikklikkja hawn"
 }
