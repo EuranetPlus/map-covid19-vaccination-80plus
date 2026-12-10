@@ -1,13 +1,12 @@
 {
-  "title": "Katere države EU ponujajo najboljše zaposlitvene možnosti?",
-  "subtitle": "Prihodnja rast zaposlenosti v teh državah v letih 2022–2035 je ocenjena na 5,6 %.",
+  "title": "Kakšna je stopnja cepljenja proti COVID-19 med ljudmi, starimi 80 let in več, v EU?",
+  "subtitle": "V sezoni 2025–26 se je poročana precepljenost proti COVID-19 med ljudmi, starimi 80 let in več, v 18 državah EU, ki so poročale, gibala od 0,4 % na Madžarskem do 85,3 % na Danskem.",
   "textNoteDescription": "Opomba",
-  "textNote": "sdchdc",
+  "textNote": "Podatki prikazujejo precepljenost proti COVID-19 med ljudmi, starimi 80 let in več, med kampanjo 2025–26, ki zajema obdobje od 1. avgusta 2025 do 27. marca 2026. Nacionalna obdobja poročanja se razlikujejo. Stopnje se nanašajo na precepljenost med to kampanjo, ne na doživljenjsko precepljenost. Prazne države niso sporočile podatkov in se ne štejejo kot nič. Podatki za Nizozemsko morda podcenjujejo precepljenost.",
   "textSourceDescription": "Vir",
-  "textSource": "sdcshdc",
+  "textSource": "ECDC (2026)",
   "linkDataAccessDescription": "Dostop do podatkov",
-  "extraInfo_DE": "Nemčija pospešuje uvedbo obnovljive energije, cilj je 80 % čiste energije do leta 2030",
-  "extraInfo_FR": "Francoski parlament je med protesti po vsej državi potrdil predlog zakona o veliki reformi priseljevanja",
-  "legend1": "Ni podatkov",
+  "legend1": "Ni na voljo podatkov",
+  "customUnitLabel": "ljudi, starih 80 let in več",
   "tooltipExtraInfoLabel": "Kliknite tukaj"
 }
