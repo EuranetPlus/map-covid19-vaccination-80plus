@@ -1,13 +1,12 @@
 {
-  "title": "Cé na tíortha san AE a thairgeann na hionchais fostaíochta is fearr?",
-  "subtitle": "Meastar gur 5.6% an fás fostaíochta amach anseo sna tíortha seo in 2022-2035.",
+  "title": "Cad é an ráta vacsaínithe COVID-19 i measc daoine atá 80 bliain d'aois agus os a chionn san AE?",
+  "subtitle": "Le linn shéasúr 2025–26, bhí clúdach vacsaínithe COVID-19 tuairiscithe i measc daoine 80 bliain d’aois agus os a chionn idir 0.4% san Ungáir agus 85.3% sa Danmhairg i 18 dtír AE a thuairiscigh an vacsaín.",
   "textNoteDescription": "Nóta",
-  "textNote": "sdchdc",
+  "textNote": "Léiríonn na figiúirí clúdach vacsaínithe COVID-19 i measc daoine 80 bliain d'aois agus os a chionn le linn fheachtas 2025–26, ag clúdach an 1 Lúnasa 2025 go dtí an 27 Márta 2026. Bíonn tréimhsí tuairiscithe náisiúnta éagsúil. Baineann na rátaí le vacsaíniú le linn an fheachtais seo, ní le vacsaíniú ar feadh an tsaoil. Níor thuairiscigh tíortha bána sonraí agus ní chomhaireamh iad mar náid. D’fhéadfadh sonraí na hÍsiltíre an glacadh a mheas faoina luach.",
   "textSourceDescription": "Foinse",
-  "textSource": "sdcshdc",
-  "linkDataAccessDescription": "Faigh rochtain ar na sonraí",
-  "extraInfo_DE": "Luathaíonn an Ghearmáin Rolladh Amach Fuinnimh In-athnuaite, Dírítear 80% ar Chumhacht Ghlan faoi 2030",
-  "extraInfo_FR": "Formheasann Parlaimint na Fraince Bille um Athchóiriú an Mhór-Imirce i measc Agóidí ar fud na tíre",
+  "textSource": "ECDC (2026)",
+  "linkDataAccessDescription": "Rochtain ar na sonraí",
   "legend1": "Níl aon sonraí ar fáil",
+  "customUnitLabel": "de dhaoine 80 bliain d'aois agus os a chionn",
   "tooltipExtraInfoLabel": "Cliceáil anseo"
 }
