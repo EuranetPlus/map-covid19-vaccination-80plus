@@ -1,13 +1,12 @@
 {
-  "title": "Millised ELi riigid pakuvad parimaid töövõimalusi?",
-  "subtitle": "Nendes riikides on edaspidine tööhõive kasv aastatel 2022–2035 hinnanguliselt 5,6%.",
+  "title": "Milline on COVID-19 vaktsineerimise määr 80-aastaste ja vanemate inimeste seas ELis?",
+  "subtitle": "Hooajal 2025–2026 oli COVID-19 vaktsineerimise hõlmatus 80-aastaste ja vanemate inimeste seas 18 aruandva EL-i riigi lõikes vahemikus 0,4% Ungaris kuni 85,3% Taanis.",
   "textNoteDescription": "Märkus",
-  "textNote": "sdchdc",
+  "textNote": "Arvud näitavad COVID-19 vaktsineerimise ulatust 80-aastaste ja vanemate inimeste seas 2025.–2026. aasta kampaania ajal, mis hõlmab ajavahemikku 1. august 2025 kuni 27. märts 2026. Riiklikud aruandlusperioodid on erinevad. Määrad puudutavad vaktsineerimist selle kampaania ajal, mitte eluaegset vaktsineerimist. Tühjaks märgitud riigid andmeid ei esitanud ja neid ei loeta nulliks. Hollandi andmed võivad hõlmatust alahinnata.",
   "textSourceDescription": "Allikas",
-  "textSource": "sdcshdc",
+  "textSource": "Haiguste Ennetamise ja Tõrje Keskus (2026)",
   "linkDataAccessDescription": "Juurdepääs andmetele",
-  "extraInfo_DE": "Saksamaa kiirendab taastuvenergia kasutuselevõttu, seab eesmärgiks 80% puhta energia kasutamise aastaks 2030",
-  "extraInfo_FR": "Prantsusmaa parlament kiitis üleriigiliste protestide taustal heaks immigratsioonireformi seaduse eelnõu",
-  "legend1": "Andmed puuduvad",
-  "tooltipExtraInfoLabel": "Klõpsake siin"
+  "legend1": "Andmed pole saadaval",
+  "customUnitLabel": "80-aastastest ja vanematest inimestest",
+  "tooltipExtraInfoLabel": "Kliki siia"
 }
