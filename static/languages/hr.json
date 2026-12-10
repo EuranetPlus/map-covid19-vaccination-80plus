@@ -1,13 +1,12 @@
 {
-  "title": "Koje zemlje EU-a nude najbolje izglede za zapošljavanje?",
-  "subtitle": "Budući rast zaposlenosti u tim zemljama u razdoblju 2022. – 2035. procjenjuje se na 5,6%.",
+  "title": "Kolika je stopa cijepljenja protiv COVID-19 među osobama u dobi od 80 i više godina u EU?",
+  "subtitle": "Tijekom sezone 2025.–2026., prijavljena pokrivenost cijepljenjem protiv COVID-19 među osobama u dobi od 80 i više godina kretala se od 0,4% u Mađarskoj do 85,3% u Danskoj u 18 zemalja EU koje su podnijele izvješća.",
   "textNoteDescription": "Bilješka",
-  "textNote": "sdchdc",
+  "textNote": "Podaci pokazuju pokrivenost cijepljenjem protiv COVID-19 među osobama u dobi od 80 i više godina tijekom kampanje 2025. – 2026., koja obuhvaća razdoblje od 1. kolovoza 2025. do 27. ožujka 2026. Nacionalna razdoblja izvješćivanja variraju. Stope se odnose na cijepljenje tijekom ove kampanje, a ne na doživotno cijepljenje. Zemlje koje nemaju podatke nisu prijavile podatke i ne računaju se kao nula. Podaci za Nizozemsku mogu podcijeniti prihvaćenost.",
   "textSourceDescription": "Izvor",
-  "textSource": "sdcshdc",
-  "linkDataAccessDescription": "Pristupite podacima",
-  "extraInfo_DE": "Njemačka ubrzava uvođenje obnovljive energije, cilj je 80% čiste energije do 2030.",
-  "extraInfo_FR": "Francuski parlament odobrio veliki nacrt zakona o useljeničkoj reformi usred prosvjeda diljem zemlje",
+  "textSource": "ECDC (2026.)",
+  "linkDataAccessDescription": "Pristup podacima",
   "legend1": "Nema dostupnih podataka",
+  "customUnitLabel": "osoba u dobi od 80 i više godina",
   "tooltipExtraInfoLabel": "Kliknite ovdje"
 }
