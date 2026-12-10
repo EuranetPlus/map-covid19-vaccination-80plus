@@ -1,13 +1,12 @@
 {
-  "title": "Mely uniós országok kínálják a legjobb foglalkoztatási kilátásokat?",
-  "subtitle": "A foglalkoztatás jövőbeni növekedése ezekben az országokban 2022 és 2035 között 5,6%-ra becsülhető.",
+  "title": "Mekkora a COVID-19 elleni oltási arány a 80 éves és idősebb lakosság körében az EU-ban?",
+  "subtitle": "A 2025–26-os szezonban a 80 éves és idősebb lakosság körében jelentett COVID-19 oltási lefedettség 18 adatszolgáltató uniós országban 0,4% (Magyarország) és 85,3% (Dánia) között mozgott.",
   "textNoteDescription": "Jegyzet",
-  "textNote": "sdchdc",
+  "textNote": "Az adatok a 80 éves és idősebb lakosság COVID-19 elleni oltási lefedettségét mutatják a 2025–2026-os kampány során, amely 2025. augusztus 1. és 2026. március 27. között volt. Az országos jelentési időszakok eltérőek. Az arányok a kampány alatti oltásra vonatkoznak, nem az élethosszig tartó oltásra. Az üres országok nem jelentettek adatokat, és nem számítanak nullának. A holland adatok alábecsülhetik az oltottságot.",
   "textSourceDescription": "Forrás",
-  "textSource": "sdcshdc",
+  "textSource": "ECDC (2026)",
   "linkDataAccessDescription": "Hozzáférés az adatokhoz",
-  "extraInfo_DE": "Németország felgyorsítja a megújuló energia elterjedését, és 2030-ra a 80%-os tiszta energia elérését tűzi ki célul",
-  "extraInfo_FR": "A francia parlament országos tiltakozások közepette jóváhagyta a jelentős bevándorlási reformról szóló törvényjavaslatot",
-  "legend1": "Nincs adat",
+  "legend1": "Nincsenek elérhető adatok",
+  "customUnitLabel": "a 80 éves és idősebb emberek közül",
   "tooltipExtraInfoLabel": "Kattintson ide"
 }
