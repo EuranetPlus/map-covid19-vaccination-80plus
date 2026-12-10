@@ -1,13 +1,12 @@
 {
-  "title": "Vilka EU-länder erbjuder de bästa sysselsättningsmöjligheterna?",
-  "subtitle": "Framtida sysselsättningstillväxt i dessa länder 2022-2035 beräknas till 5,6 %.",
+  "title": "Hur stor är vaccinationsgraden mot covid-19 bland personer 80 år och äldre i EU?",
+  "subtitle": "Under säsongen 2025–26 varierade den rapporterade vaccinationstäckningen mot covid-19 bland personer i åldern 80 år och äldre från 0,4 % i Ungern till 85,3 % i Danmark i 18 rapporterande EU-länder.",
   "textNoteDescription": "Notera",
-  "textNote": "sdchdc",
+  "textNote": "Siffrorna visar vaccinationstäckningen för covid-19 bland personer i åldern 80 år och äldre under kampanjen 2025–26, som omfattar perioden 1 augusti 2025 till 27 mars 2026. Nationella rapporteringsperioder varierar. Siffervärdena avser vaccination under denna kampanj, inte livstidsvaccination. Länder som inte rapporterade data rapporterade inte och räknas inte som noll. Nederländska data kan underskatta vaccinationsupptaget.",
   "textSourceDescription": "Källa",
-  "textSource": "sdcshdc",
-  "linkDataAccessDescription": "Få åtkomst till data",
-  "extraInfo_DE": "Tyskland accelererar utbyggnaden av förnybar energi, siktar på 80 % ren kraft till 2030",
-  "extraInfo_FR": "Det franska parlamentet godkänner lagförslaget om stora invandringsreformer under rikstäckande protester",
+  "textSource": "ECDC (2026)",
+  "linkDataAccessDescription": "Åtkomst till data",
   "legend1": "Inga data tillgängliga",
+  "customUnitLabel": "av personer 80 år och äldre",
   "tooltipExtraInfoLabel": "Klicka här"
 }
