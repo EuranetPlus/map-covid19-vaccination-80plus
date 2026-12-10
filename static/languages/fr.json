@@ -1,13 +1,12 @@
 {
-  "title": "Quels pays de l’UE offrent les meilleures perspectives d’emploi ?",
-  "subtitle": "La croissance future de l’emploi dans ces pays en 2022-2035 est estimée à 5,6 %.",
+  "title": "Quel est le taux de vaccination contre la COVID-19 chez les personnes âgées de 80 ans et plus dans l'UE ?",
+  "subtitle": "Au cours de la saison 2025-2026, la couverture vaccinale contre la COVID-19 chez les personnes âgées de 80 ans et plus variait de 0,4 % en Hongrie à 85,3 % au Danemark dans 18 pays de l'UE ayant communiqué leurs données.",
   "textNoteDescription": "Note",
-  "textNote": "sdchdc",
+  "textNote": "Ces chiffres présentent la couverture vaccinale contre la COVID-19 chez les personnes âgées de 80 ans et plus lors de la campagne 2025-2026, du 1er août 2025 au 27 mars 2026. Les périodes de déclaration varient selon les pays. Les taux indiqués concernent la vaccination pendant cette campagne et non la vaccination cumulée au cours de la vie. Les pays non renseignés n'ont pas communiqué de données et ne sont donc pas comptabilisés comme ayant une valeur nulle. Les données des Pays-Bas pourraient sous-estimer le taux de vaccination.",
   "textSourceDescription": "Source",
-  "textSource": "sdcshdc",
+  "textSource": "ECDC (2026)",
   "linkDataAccessDescription": "Accéder aux données",
-  "extraInfo_DE": "L'Allemagne accélère le déploiement des énergies renouvelables et vise 80 % d'énergie propre d'ici 2030",
-  "extraInfo_FR": "Le Parlement français approuve un important projet de loi sur la réforme de l'immigration au milieu de manifestations à l'échelle nationale",
   "legend1": "Aucune donnée disponible",
+  "customUnitLabel": "des personnes âgées de 80 ans et plus",
   "tooltipExtraInfoLabel": "Cliquez ici"
 }
