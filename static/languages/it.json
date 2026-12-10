@@ -1,13 +1,12 @@
 {
-  "title": "Quali paesi dell'UE offrono le migliori prospettive di occupazione?",
-  "subtitle": "Si stima che la crescita futura dell'occupazione in questi paesi nel periodo 2022-2035 sarà del 5,6%.",
+  "title": "Qual è il tasso di vaccinazione contro il COVID-19 tra le persone di età pari o superiore a 80 anni nell'UE?",
+  "subtitle": "Durante la stagione 2025-2026, la copertura vaccinale contro il COVID-19 tra le persone di età pari o superiore a 80 anni è variata dallo 0,4% in Ungheria all'85,3% in Danimarca, considerando i 18 paesi dell'UE che hanno fornito dati.",
   "textNoteDescription": "Nota",
-  "textNote": "sdchdc",
+  "textNote": "Le cifre mostrano la copertura vaccinale contro il COVID-19 tra le persone di età pari o superiore a 80 anni durante la campagna 2025-2026, che va dal 1° agosto 2025 al 27 marzo 2026. I periodi di riferimento nazionali variano. I tassi si riferiscono alla vaccinazione effettuata durante questa campagna, non alla vaccinazione totale nell'arco della vita. I paesi non indicati non hanno fornito dati e non vengono conteggiati come zero. I dati dei Paesi Bassi potrebbero sottostimare il tasso di adesione.",
   "textSourceDescription": "Fonte",
-  "textSource": "sdcshdc",
-  "linkDataAccessDescription": "Accedi ai dati",
-  "extraInfo_DE": "La Germania accelera il lancio delle energie rinnovabili, puntando all'80% di energia pulita entro il 2030",
-  "extraInfo_FR": "Il Parlamento francese approva un importante disegno di legge sulla riforma dell'immigrazione tra le proteste nazionali",
+  "textSource": "ECDC (2026)",
+  "linkDataAccessDescription": "Accedere ai dati",
   "legend1": "Nessun dato disponibile",
+  "customUnitLabel": "di persone di età pari o superiore a 80 anni",
   "tooltipExtraInfoLabel": "clicca qui"
 }
