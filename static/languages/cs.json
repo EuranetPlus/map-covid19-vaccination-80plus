@@ -1,13 +1,12 @@
 {
-  "title": "Které země EU nabízejí nejlepší vyhlídky na zaměstnání?",
-  "subtitle": "Budoucí růst zaměstnanosti v těchto zemích v letech 2022-2035 se odhaduje na 5,6 %.",
+  "title": "Jaká je míra proočkovanosti proti COVID-19 u lidí ve věku 80 let a starších v EU?",
+  "subtitle": "Během sezóny 2025–26 se hlášená proočkovanost proti COVID-19 u osob ve věku 80 let a starších pohybovala od 0,4 % v Maďarsku do 85,3 % v Dánsku v 18 zemích EU, které poskytly údaje.",
   "textNoteDescription": "Poznámka",
-  "textNote": "sdchdc",
+  "textNote": "Údaje ukazují proočkovanost osob ve věku 80 let a starších proti COVID-19 během kampaně 2025–2026, která pokrývala období od 1. srpna 2025 do 27. března 2026. Národní období hlášení se liší. Míry se týkají proočkovanosti během této kampaně, nikoli celoživotního očkování. Země, které neuvádějí údaje, údaje nenahlásily a nejsou započítány jako nulové. Údaje z Nizozemska mohou být podhodnocené.",
   "textSourceDescription": "Zdroj",
-  "textSource": "sdcshdc",
+  "textSource": "ECDC (2026)",
   "linkDataAccessDescription": "Přístup k datům",
-  "extraInfo_DE": "Německo urychluje zavádění obnovitelné energie a do roku 2030 si klade za cíl 80 % čisté energie",
-  "extraInfo_FR": "Francouzský parlament schválil návrh zákona o velké imigrační reformě uprostřed celonárodních protestů",
-  "legend1": "Nejsou k dispozici žádné údaje",
+  "legend1": "Žádné údaje k dispozici",
+  "customUnitLabel": "lidí ve věku 80 let a více",
   "tooltipExtraInfoLabel": "Klikněte zde"
 }
