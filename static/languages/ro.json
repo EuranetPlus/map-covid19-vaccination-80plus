@@ -1,13 +1,12 @@
 {
-  "title": "Care țări UE oferă cele mai bune perspective de angajare?",
-  "subtitle": "Creșterea viitoare a ocupării forței de muncă în aceste țări în perioada 2022-2035 este estimată la 5,6%.",
+  "title": "Care este rata de vaccinare împotriva COVID-19 în rândul persoanelor cu vârsta de 80 de ani și peste în UE?",
+  "subtitle": "În sezonul 2025-2026, acoperirea vaccinală împotriva COVID-19 raportată în rândul persoanelor cu vârsta de 80 de ani și peste a variat de la 0,4% în Ungaria la 85,3% în Danemarca, în 18 țări ale UE care au raportat.",
   "textNoteDescription": "Nota",
-  "textNote": "sdchdc",
+  "textNote": "Cifrele arată acoperirea vaccinală împotriva COVID-19 în rândul persoanelor cu vârsta de 80 de ani și peste în timpul campaniei 2025-2026, acoperind perioada 1 august 2025 - 27 martie 2026. Perioadele naționale de raportare variază. Ratele se referă la vaccinarea în timpul acestei campanii, nu la vaccinarea pe viață. Țările necompletate nu au raportat date și nu sunt considerate zero. Este posibil ca datele din Țările de Jos să subestimeze rata de vaccinare.",
   "textSourceDescription": "Sursă",
-  "textSource": "sdcshdc",
+  "textSource": "ECDC (2026)",
   "linkDataAccessDescription": "Accesați datele",
-  "extraInfo_DE": "Germania accelerează lansarea energiei regenerabile, țintește 80% energie curată până în 2030",
-  "extraInfo_FR": "Parlamentul francez aprobă un proiect de lege major de reformă a imigrației pe fondul protestelor la nivel național",
-  "legend1": "Nu există date disponibile",
+  "legend1": "Nu sunt disponibile date",
+  "customUnitLabel": "de persoane cu vârsta de 80 de ani și peste",
   "tooltipExtraInfoLabel": "Click aici"
 }
