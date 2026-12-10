@@ -1,13 +1,12 @@
 {
-  "title": "Które kraje UE oferują najlepsze perspektywy zatrudnienia?",
-  "subtitle": "Szacuje się, że przyszły wzrost zatrudnienia w tych krajach w latach 2022–2035 wyniesie 5,6%.",
+  "title": "Jaki jest wskaźnik szczepień przeciwko COVID-19 wśród osób w wieku 80 lat i starszych w UE?",
+  "subtitle": "W sezonie 2025–2026 odnotowano, że odsetek zaszczepionych przeciwko COVID-19 osób w wieku 80 lat i starszych wahał się od 0,4% na Węgrzech do 85,3% w Danii wśród 18 krajów UE, które przesłały raport.",
   "textNoteDescription": "Notatka",
-  "textNote": "sdchdc",
+  "textNote": "Dane przedstawiają odsetek szczepień przeciwko COVID-19 wśród osób w wieku 80 lat i starszych w kampanii 2025–2026, obejmującej okres od 1 sierpnia 2025 r. do 27 marca 2026 r. Krajowe okresy sprawozdawcze różnią się między sobą. Podane wskaźniki dotyczą szczepień w trakcie tej kampanii, a nie szczepień w ciągu całego życia. Kraje, dla których nie podano danych, nie zgłosiły ich i nie są liczone jako zero. Dane z Holandii mogą zaniżać wskaźnik szczepień.",
   "textSourceDescription": "Źródło",
-  "textSource": "sdcshdc",
-  "linkDataAccessDescription": "Uzyskaj dostęp do danych",
-  "extraInfo_DE": "Niemcy przyspieszają wdrażanie energii odnawialnej, dążąc do 80% czystej energii do 2030 r.",
-  "extraInfo_FR": "Parlament francuski zatwierdza projekt ustawy o dużej reformie imigracyjnej w obliczu ogólnokrajowych protestów",
+  "textSource": "ECDC (2026)",
+  "linkDataAccessDescription": "Dostęp do danych",
   "legend1": "Brak dostępnych danych",
+  "customUnitLabel": "osób w wieku 80 lat i więcej",
   "tooltipExtraInfoLabel": "Kliknij tutaj"
 }
