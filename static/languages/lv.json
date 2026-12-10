@@ -1,13 +1,12 @@
 {
-  "title": "Kuras ES valstis piedāvā vislabākās nodarbinātības izredzes?",
-  "subtitle": "Nākotnes nodarbinātības pieaugums šajās valstīs 2022.-2035.gadā tiek lēsts 5,6% apmērā.",
+  "title": "Kāds ir COVID-19 vakcinācijas līmenis ES iedzīvotāju vidū vecumā no 80 gadiem?",
+  "subtitle": "2025.–2026. gada sezonā ziņotā COVID-19 vakcinācijas aptvere 80 gadus vecu un vecāku cilvēku vidū 18 ziņojošajās ES valstīs svārstījās no 0,4 % Ungārijā līdz 85,3 % Dānijā.",
   "textNoteDescription": "Piezīme",
-  "textNote": "sdchdc",
+  "textNote": "Skaitļi parāda COVID-19 vakcinācijas aptvērumu 80 gadus vecu un vecāku cilvēku vidū 2025.–2026. gada kampaņas laikā, aptverot laika posmu no 2025. gada 1. augusta līdz 2026. gada 27. martam. Valstu ziņošanas periodi atšķiras. Rādītāji attiecas uz vakcināciju šīs kampaņas laikā, nevis uz vakcināciju mūža garumā. Tukšās valstis datus neziņoja, un tās netiek uzskatītas par nulli. Nīderlandes dati var nepietiekami novērtēt vakcinācijas aptvērumu.",
   "textSourceDescription": "Avots",
-  "textSource": "sdcshdc",
+  "textSource": "ECDC (2026)",
   "linkDataAccessDescription": "Piekļūstiet datiem",
-  "extraInfo_DE": "Vācija paātrina atjaunojamās enerģijas ieviešanu, paredz 80% tīras enerģijas līdz 2030. gadam",
-  "extraInfo_FR": "Francijas parlaments valsts mēroga protestu laikā apstiprina nozīmīgo imigrācijas reformas likumprojektu",
-  "legend1": "Nav pieejami dati",
+  "legend1": "Dati nav pieejami",
+  "customUnitLabel": "cilvēkiem vecumā no 80 gadiem un vecākiem",
   "tooltipExtraInfoLabel": "Noklikšķiniet šeit"
 }
