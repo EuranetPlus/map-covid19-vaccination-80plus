@@ -1,13 +1,12 @@
 {
-  "title": "Kurios ES šalys siūlo geriausias įsidarbinimo perspektyvas?",
-  "subtitle": "Skaičiuojama, kad būsimas užimtumo augimas šiose šalyse 2022–2035 m. sieks 5,6 proc.",
+  "title": "Koks yra COVID-19 skiepijimo rodiklis tarp 80 metų ir vyresnių žmonių ES?",
+  "subtitle": "2025–2026 m. sezone pranešta COVID-19 skiepijimo aprėptis tarp 80 metų ir vyresnių asmenų 18-oje duomenis teikiančių ES šalių svyravo nuo 0,4 % Vengrijoje iki 85,3 % Danijoje.",
   "textNoteDescription": "Pastaba",
-  "textNote": "sdchdc",
+  "textNote": "Skaičiai rodo COVID-19 skiepijimo aprėptį tarp 80 metų ir vyresnių asmenų 2025–2026 m. kampanijos metu, apimančią laikotarpį nuo 2025 m. rugpjūčio 1 d. iki 2026 m. kovo 27 d. Nacionaliniai ataskaitų teikimo laikotarpiai skiriasi. Nurodyti rodikliai susiję su skiepijimu šios kampanijos metu, o ne su skiepijimu visą gyvenimą. Tuščios šalys duomenų nepateikė ir nėra skaičiuojamos kaip nulis. Nyderlandų duomenys gali nepakankamai įvertinti skiepijimo aprėptį.",
   "textSourceDescription": "Šaltinis",
-  "textSource": "sdcshdc",
-  "linkDataAccessDescription": "Pasiekite duomenis",
-  "extraInfo_DE": "Vokietija paspartina atsinaujinančios energijos diegimą ir siekia 80 % švarios energijos iki 2030 m.",
-  "extraInfo_FR": "Prancūzijos parlamentas, kilus protestams visoje šalyje, patvirtino pagrindinį imigracijos reformos įstatymo projektą",
+  "textSource": "ECDC (2026 m.)",
+  "linkDataAccessDescription": "Prieiga prie duomenų",
   "legend1": "Nėra duomenų",
-  "tooltipExtraInfoLabel": "Spauskite čia"
+  "customUnitLabel": "80 metų ir vyresnių žmonių",
+  "tooltipExtraInfoLabel": "Spustelėkite čia"
 }
