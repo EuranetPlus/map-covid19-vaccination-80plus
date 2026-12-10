@@ -1,13 +1,12 @@
 {
-  "title": "Welke EU-landen bieden de beste werkgelegenheidsvooruitzichten?",
-  "subtitle": "De toekomstige werkgelegenheidsgroei in deze landen in de periode 2022-2035 wordt geschat op 5,6%.",
+  "title": "Wat is het vaccinatiepercentage tegen COVID-19 onder mensen van 80 jaar en ouder in de EU?",
+  "subtitle": "Tijdens het seizoen 2025-2026 varieerde de gerapporteerde vaccinatiegraad tegen COVID-19 onder mensen van 80 jaar en ouder van 0,4% in Hongarije tot 85,3% in Denemarken, verdeeld over 18 rapporterende EU-landen.",
   "textNoteDescription": "Opmerking",
-  "textNote": "sdchdc",
+  "textNote": "De cijfers tonen de COVID-19-vaccinatiegraad onder mensen van 80 jaar en ouder tijdens de campagne van 2025-2026, die loopt van 1 augustus 2025 tot en met 27 maart 2026. De nationale rapportageperiodes variëren. De percentages hebben betrekking op vaccinatie tijdens deze campagne, niet op vaccinatie gedurende het hele leven. Landen zonder gegevens hebben geen gegevens gerapporteerd en worden niet als nul geteld. De gegevens voor Nederland kunnen de vaccinatiegraad onderschatten.",
   "textSourceDescription": "Bron",
-  "textSource": "sdcshdc",
+  "textSource": "ECDC (2026)",
   "linkDataAccessDescription": "Toegang tot de gegevens",
-  "extraInfo_DE": "Duitsland versnelt uitrol van hernieuwbare energie, streeft naar 80% schone energie in 2030",
-  "extraInfo_FR": "Frans parlement keurt groot wetsvoorstel immigratiehervorming goed te midden van landelijke protesten",
   "legend1": "Geen gegevens beschikbaar",
+  "customUnitLabel": "van mensen van 80 jaar en ouder",
   "tooltipExtraInfoLabel": "Klik hier"
 }
