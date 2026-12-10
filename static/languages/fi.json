@@ -1,13 +1,12 @@
 {
-  "title": "Mitkä EU-maat tarjoavat parhaat työllisyysnäkymät?",
-  "subtitle": "Näissä maissa tulevaisuudessa työllisyyden kasvun arvioidaan olevan 5,6 % vuosina 2022-2035.",
-  "textNoteDescription": "Huom",
-  "textNote": "sdchdc",
+  "title": "Mikä on COVID-19-rokotuskattavuuden taso yli 80-vuotiailla EU:ssa?",
+  "subtitle": "Kaudella 2025–26 raportoitu COVID-19-rokotuskattavuus 80-vuotiaiden ja sitä vanhempien keskuudessa vaihteli Unkarin 0,4 prosentista Tanskan 85,3 prosenttiin 18 raportoivassa EU-maassa.",
+  "textNoteDescription": "Huomautus",
+  "textNote": "Luvut osoittavat COVID-19-rokotuskattavuuden 80-vuotiaiden ja sitä vanhempien keskuudessa kampanjan aikana 2025–2026 ajalta 1. elokuuta 2025–27. maaliskuuta 2026. Kansalliset raportointijaksot vaihtelevat. Luvut koskevat tämän kampanjan aikaisia rokotuksia, eivät elinikäisiä rokotuksia. Tyhjät maat eivät raportoineet tietoja, eikä niitä lasketa nollaksi. Alankomaiden tiedot saattavat aliarvioida rokotuskattavuuden.",
   "textSourceDescription": "Lähde",
-  "textSource": "sdcshdc",
+  "textSource": "ECDC (2026)",
   "linkDataAccessDescription": "Käytä tietoja",
-  "extraInfo_DE": "Saksa nopeuttaa uusiutuvan energian käyttöönottoa ja tavoittelee 80 % puhdasta sähköä vuoteen 2030 mennessä",
-  "extraInfo_FR": "Ranskan parlamentti hyväksyi suuren maahanmuuttouudistuksen valtakunnallisten mielenosoitusten keskellä",
-  "legend1": "Tietoja ei ole saatavilla",
+  "legend1": "Ei tietoja saatavilla",
+  "customUnitLabel": "yli 80-vuotiaista",
   "tooltipExtraInfoLabel": "Klikkaa tästä"
 }
